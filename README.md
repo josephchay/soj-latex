@@ -1,5 +1,8 @@
 # Statement of Justification - LaTeX Template
 
+> [!CAUTION]
+> Repurposed from SOJ used to falsely justify good results of FYP 2025
+
 ## Development
 
 ### Compiling
