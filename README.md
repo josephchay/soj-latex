@@ -1,8 +1,4 @@
-# Statement of Justification for Individual Dissertation Single Honours (COMP3025 UNMC) (FML1 24-25) Documentation
-
-## Overview
-
-This is the statement of justification for high distinction marks and best project nomination for the [thesis](https://github.com/Soundsation/documentation) of [Soundsation](https://github.com/Soundsation/pipeline) completed for the module Individual Dissertatino Single Honours (COMP3025 UNMC) (FML1 24-25)
+# Statement of Justification - LaTeX Template
 
 ## Development
 
