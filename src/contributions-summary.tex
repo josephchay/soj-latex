@@ -1,0 +1,55 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{csquotes} % Added for \enquote command
+
+\newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
+\newcommand{\Hrule}{\rule{\linewidth}{0.3mm}}
+
+\makeatletter
+% First define the supervisor command
+\def\@supervisor{}  % Initialize with empty value
+\newcommand{\supervisor}[1]{\def\@supervisor{#1}}
+
+% Then redefine the maketitle command
+\renewcommand{\@maketitle}{%
+  \parindent=0pt% don't indent paragraphs in the title block
+  \centering
+  {\Large \bfseries\textsc{\@title}}
+  \HRule\par%
+  \textit{\@supervisor \hfill \@author}
+  \par
+  \vspace{3mm}
+}
+\makeatother
+
+\title{Contributions of Soundsation}
+\author{Joseph E. Chay}
+\supervisor{Professor Dr. Tan Chye Cheah}
+
+\begin{document}
+  \maketitle
+
+  Soundsation introduces multiple groundbreaking scientific novelties in AI-generated music through its innovative diffusion-based framework, 
+  presenting \textbf{publication}-worthy contributions including a hierarchical VAE architecture, 
+  novel Diffusion Transformer implementation, and first-of-its-kind sentence-level alignment mechanism. 
+  These innovations achieve unprecedented long-form musical generation (up to 5m 10s) at album-grade 44.1kHz 
+  with superior metrics (CLaMP 3 score: 0.240, KL divergence: 0.372). 
+  Comprehensive ablation studies across both open-source state-of-the-art frameworks and closed-source industry-grade commercial models demonstrate 
+  Soundsation's competent performance in vocal intelligibility and musical coherence.
+  Extensive evaluative \textbf{collaboration} have been conducted through rigorous assessment 
+  by 36 professional musicians from Yamaha Music School and Bentley Music Academy, 
+  who confirmed Soundsation's exceptional quality across vocal performance, musical structure, and compositional coherence.
+  This professional validation was further strengthened by lay listener evaluations from 38 music students' parents, 
+  who successfully inferred genre characteristics in blind testing sessions.
+  This industry endorsement establishes a practical \textbf{commercialization} pathway, 
+  with Yamaha Music School already offering to integrate our system into their curriculum for student creativity and composition development. 
+  With Yamaha Music School's integration serving as a development testbed, 
+  we aim to enhance Soundsation's capabilities while 
+  gathering iterative refinement based on instructor feedback. 
+  Phased expansion to additional music academies will leverage documented student outcomes, 
+  while propelling parallel development through subscription services for independent musicians, DAW plugin integration, 
+  and API access for third-party developers.
+
+\end{document}

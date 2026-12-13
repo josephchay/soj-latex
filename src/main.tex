@@ -1,0 +1,67 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{csquotes} % Added for \enquote command
+
+\newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
+\newcommand{\Hrule}{\rule{\linewidth}{0.3mm}}
+
+\makeatletter
+% First define the supervisor command
+\def\@supervisor{}  % Initialize with empty value
+\newcommand{\supervisor}[1]{\def\@supervisor{#1}}
+
+% Then redefine the maketitle command
+\renewcommand{\@maketitle}{%
+  \parindent=0pt% don't indent paragraphs in the title block
+  \centering
+  {\Large \bfseries\textsc{\@title}}
+  \HRule\par%
+  \textit{\@supervisor \hfill \@author}
+  \par
+  \vspace{1mm}
+}
+\makeatother
+
+\title{Contributions of Soundsation}
+% \title{Assessment Justification and Best Project Nomination}
+\author{Joseph E. Chay}
+\supervisor{Professor Dr. Tan Chye Cheah}
+
+\begin{document}
+  \vspace*{-2cm}
+  \maketitle
+
+  This work merits \textbf{nomination} as best Final Year Project through unprecedented convergence of groundbreaking \textbf{scientific novelties}, transformative \textbf{domain impact}, and profound \textbf{societal benefits}. Our \textbf{scientific contributions} pioneer the nascent field of Lyrics-To-Song synthesis with first full-diffusion-based model for end-to-end song generation, introducing multiple publication-worthy innovations including first-of-its-kind sentence-level alignment mechanism addressing discontinuous temporal correspondence and accompaniment interference through phoneme-level G2P conversion and latent-aligned sequence processing. The hierarchical VAE architecture achieves 2048× compression (44.1kHz to 21.5Hz frame rate) while preserving spectro-temporal characteristics through novel lossy-to-lossless reconstruction methodology. Our breakthrough DiT utilizes 1.1B parameters with 16 LLaMA decoder layers, 32-head self-attention mechanisms, v-objective diffusion with logit-normal sampling, and innovative CFG scaling. Revolutionary LSTM-RNN style processing provides global coherence control, while three-stream preprocessing pipeline simultaneously handles lyrics, style conditioning, and waveform processing. The framework incorporates advanced SEP U-Net architecture, specialized VAD neural networks, MSA, and ASR systems, with systematic exploration from 1D/2D U-Net morphologies to transformer-diffusion hybrids utilizing ReHE and ReHaE loss functions, trained on comprehensive 102,432-song dataset totaling 13,721 hours. These innovations possess exceptional patentability potential through novel cross-modal audio generation algorithms and proprietary neural architectures. Our \textbf{domain impact} establishes revolutionary standards in the embryonic field of text-to-music generation, achieving superior performance metrics including CLaMP 3 score of 0.240 (outperforming Udio's 0.149 and SunoV4's 0.168), optimal KL divergence of 0.372, remarkable WER of 7.2%, and exceptional PER of 14.94%, while enabling full-length stereo compositions (up to 5 minutes 10 seconds) at professional 44.1kHz quality with inference speed approximately equal to audio length—capabilities substantially surpassing existing approaches including Jukebox, MusicLM, AudioGen, and commercial systems, positioning this research at forefront of emerging technological revolution in AI-generated music. Most importantly, our \textbf{societal impact} delivers transformative democratization of music creation by empowering individuals completely lacking musical knowledge, training, or instrumental skills to generate professional-quality songs from simple text descriptions, fundamentally removing traditional barriers that have historically excluded non-musicians from creative expression. This breakthrough revolutionizes digital marketing campaigns by enabling businesses to generate custom background music tailored to specific brand messages and target audiences without expensive licensing or studio costs. Social media platforms benefit tremendously as content creators can now produce personalized soundtracks matching their video content, while lay listeners gain unprecedented ability to generate music reflecting their personal preferences, emotions, or specific moments, creating truly personalized listening experiences previously impossible. The technology particularly benefits individuals with physical disabilities facing challenges with traditional instruments, provides therapeutic applications across healthcare settings, revolutionizes educational accessibility in music institutions, and empowers diverse communities to express their cultural narratives through accessible AI-powered composition tools that fundamentally reshape how society interacts with, creates, and personalizes music for everyday life. This convergence of technical excellence, domain advancement, and humanitarian benefit exemplifies the pinnacle of undergraduate research achievement in emerging AI frontiers.
+  
+  Practical effectiveness substantiated through extensive \textbf{collaborative} 
+  evaluation with music industry professionals. We conducted assessment sessions with 36 
+  professionally trained musicians from Yamaha Music School and Bentley Music Academy.
+  Expert evaluators confirmed exceptional quality in vocal performance, 
+  musical structure, melodic attractiveness, instrumental quality, 
+  and compositional coherence, with strengths maintaining rhythmic precision and 
+  thematic consistency throughout extended compositions. 
+  Validation strengthened by lay listener evaluations 
+  with 38 parents of music students in blind testing sessions. 
+  Results demonstrated remarkable success in genre recognition, 
+  with participants correctly identifying musical styles with accuracy significantly exceeding random chance. 
+  Confusion patterns aligned with musicologically related genre pairs (Hip-Hop and Reggae), 
+  indicating Soundsation captures sophisticated stylistic nuances that non-experts recognize. 
+  Dual-validation approach provides comprehensive evidence of real-world effectiveness and musical authenticity.
+  
+  Industry collaborations yielded tangible \textbf{commercialization} opportunities, 
+  with Yamaha Music School offering to integrate Soundsation into curriculum as composition tool for developing creativity among music students. 
+  \textbf{Partnership} provides market validation and establishes practical development 
+  pathway with immediate real-world application. 
+  Integration serves as sophisticated testbed environment, 
+  allowing structured feedback while continuously enhancing capabilities. 
+  Following initial deployment, we envision expansion to other music schools 
+  while documenting educational benefits. 
+  We're exploring commercialization options including subscription access for independent musicians, 
+  plugin integration for music production software, 
+  and API development for third-party applications. 
+  Approach focuses on building from existing Yamaha partnership while remaining open to 
+  opportunities in educational and professional music markets.
+
+\end{document}
